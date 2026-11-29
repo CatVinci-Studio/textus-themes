@@ -23,8 +23,8 @@
           "description": "像 GitHub 显示 README 那样排版：系统无衬线字体，白底或 GitHub 的深色页面，一、二级标题带分隔线，灰色引用，隔行底色的表格，代码用 GitHub 自己的配色。参照 github-markdown-css 编写，与 GitHub 官方无关。"
         }
       },
-      "installs": 159,
-      "installs30": 159
+      "installs": 161,
+      "installs30": 161
     },
     {
       "id": "one-dark",
@@ -46,8 +46,8 @@
           "description": "写代码的人最爱的写作配色：白天 One Light，夜里 One Dark，蓝色链接，标题依次为紫、蓝、绿、金，代码也用同一套颜色。基于 Atom One 配色。"
         }
       },
-      "installs": 186,
-      "installs30": 186
+      "installs": 190,
+      "installs30": 190
     },
     {
       "id": "rose-pine",
@@ -69,8 +69,8 @@
           "description": "柔和自然：白天是 Rosé Pine Dawn 的暖色纸面，夜里换成 Rosé Pine 的深色，鸢尾紫点缀、松绿链接、玫瑰色引用。基于 Rosé Pine 配色。"
         }
       },
-      "installs": 74,
-      "installs30": 74
+      "installs": 75,
+      "installs30": 75
     },
     {
       "id": "solarized",
@@ -138,8 +138,8 @@
           "description": "适合整理笔记：引用、代码、表格和提示块各自放在圆角卡片里，浅灰底色配靛蓝点缀，二级标题下方有分隔线另起一节。版式与配色参考 Border，CSS 为我们自己编写。"
         }
       },
-      "installs": 62,
-      "installs30": 62
+      "installs": 64,
+      "installs30": 64
     },
     {
       "id": "compact",
@@ -184,8 +184,8 @@
           "description": "长文阅读和研究笔记都清晰：冷白底上的近黑文字，18 px 字号，红色与藏青标题，链接始终带下划线，一级标题下有实线，代码用边框隔开。正文对比度达到 WCAG AAA。配色参考 ITS，CSS 为我们自己编写。"
         }
       },
-      "installs": 75,
-      "installs30": 75
+      "installs": 76,
+      "installs30": 76
     },
     {
       "id": "outline",
@@ -207,8 +207,8 @@
           "description": "适合计划、待办和大纲：冷白底上的简洁无衬线字体，标题按级别换色，粉色粗体、青绿引用，列表项留白宽松。配色参考 Things，CSS 为我们自己编写。"
         }
       },
-      "installs": 64,
-      "installs30": 64
+      "installs": 65,
+      "installs30": 65
     },
     {
       "id": "reading-room",
@@ -321,7 +321,7 @@
         }
       },
       "installs": 26,
-      "installs30": 26
+      "installs30": 25
     },
     {
       "id": "inkpaper",
@@ -367,7 +367,7 @@
         }
       },
       "installs": 42,
-      "installs30": 42
+      "installs30": 41
     },
     {
       "id": "lazuli",
@@ -389,8 +389,8 @@
           "description": "靛蓝而清爽：标题居中，二级标题衬在纯蓝色带上，标题用衬线、正文用无衬线，粗体和列表符号为蓝色。参考 YiNN 的 Lapis。"
         }
       },
-      "installs": 36,
-      "installs30": 36
+      "installs": 37,
+      "installs30": 37
     },
     {
       "id": "nosferatu",
