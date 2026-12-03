@@ -848,13 +848,29 @@
 }
 
 /* Textus 把表格包在 .table-scroll（overflow-x: auto / overflow-y: hidden）
-   里做横向滚动，这个滚动容器会把表格自己的 box-shadow 在「表格底 + 下外边距」
-   处硬切 —— 位置正好落在阴影将尽的 11–13px，看起来像渐变末端被截断。
-   给容器补一条下内边距、再用等量负外边距抵消：布局高度不变，只把裁剪边界
-   推到阴影之外，阴影最深的一段不会溢出到边界，也就裁不到。 */
+   里做横向滚动，滚动容器的裁剪边界就是它自己的内边距盒：表格的 box-shadow
+   一越过这条边界就被硬切，看起来像渐变末端被截断。
+   横向两侧原本不对称，正是「左边阴影没了、右边正常」的原因：
+     · 左：表格的 auto 左右外边距在 fit-content 的 .table-wrapper 里没有多余
+       空间可分，左边缘直接贴着裁剪边界，左侧阴影整条被切掉；
+     · 右：.table-track 给列尾的「+」条留了 20px（--table-strip-room），阴影
+       最远的那层是 16.8px 模糊，这 20px 刚好装得下，所以右边看得到。
+   补偿办法：只在左边补 20px 内边距，把裁剪边界外推 20px；再给等量负外边距，
+   让内容盒的位置和宽度都回到原处 —— 表格落点、横向滚动范围一概不变，只是左侧
+   阴影不再被切。右边不动：列尾那 20px 余量已经够用，动了反而让宽表的内容往右
+   侧留白里溢出一截。
+   max-width 是这一招的关键：Textus 的 `* { box-sizing: border-box }` 会把
+   padding 算进 .table-scroll 的 max-width: 100% 里，上限不跟着抬到
+   calc(100% + 20px)，内容盒就被挤窄 20px，每张表底下都会多出一条横向滚动条。
+   别补 padding-top / margin-top：容器没有上边框，上外边距会和 .table-wrapper
+   的 margin 折叠，把整张表往上顶。纵向的裁剪边界落在「表格 + 自己的 0.8em
+   下外边距」之后（约 13px），阴影只剩尾巴，补 8px 就够。 */
 #write .table-scroll {
   padding-bottom: 8px;
   margin-bottom: -8px;
+  padding-left: 20px;
+  margin-left: -20px;
+  max-width: calc(100% + 20px);
 }
 
 #write tr {
