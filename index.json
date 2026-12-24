@@ -23,8 +23,8 @@
           "description": "像 GitHub 显示 README 那样排版：系统无衬线字体，白底或 GitHub 的深色页面，一、二级标题带分隔线，灰色引用，隔行底色的表格，代码用 GitHub 自己的配色。参照 github-markdown-css 编写，与 GitHub 官方无关。"
         }
       },
-      "installs": 251,
-      "installs30": 129
+      "installs": 254,
+      "installs30": 123
     },
     {
       "id": "one-dark",
@@ -46,8 +46,8 @@
           "description": "写代码的人最爱的写作配色：白天 One Light，夜里 One Dark，蓝色链接，标题依次为紫、蓝、绿、金，代码也用同一套颜色。基于 Atom One 配色。"
         }
       },
-      "installs": 278,
-      "installs30": 129
+      "installs": 279,
+      "installs30": 124
     },
     {
       "id": "rose-pine",
@@ -69,8 +69,8 @@
           "description": "柔和自然：白天是 Rosé Pine Dawn 的暖色纸面，夜里换成 Rosé Pine 的深色，鸢尾紫点缀、松绿链接、玫瑰色引用。基于 Rosé Pine 配色。"
         }
       },
-      "installs": 114,
-      "installs30": 48
+      "installs": 116,
+      "installs30": 47
     },
     {
       "id": "solarized",
@@ -93,7 +93,7 @@
         }
       },
       "installs": 87,
-      "installs30": 37
+      "installs30": 33
     },
     {
       "id": "tokyo-night",
@@ -139,7 +139,7 @@
         }
       },
       "installs": 94,
-      "installs30": 45
+      "installs30": 44
     },
     {
       "id": "compact",
@@ -161,8 +161,8 @@
           "description": "一屏放下更多内容又不显拥挤：15 px 无衬线字体，行距和段距收紧，底色是 Gruvbox 的暖色纸面，标题靠颜色而不是字号区分。适合清单、日志和速记。密度与配色参考 Shimmering Focus，CSS 为我们自己编写。"
         }
       },
-      "installs": 60,
-      "installs30": 22
+      "installs": 61,
+      "installs30": 23
     },
     {
       "id": "contrast",
@@ -185,7 +185,7 @@
         }
       },
       "installs": 112,
-      "installs30": 46
+      "installs30": 43
     },
     {
       "id": "outline",
@@ -208,7 +208,7 @@
         }
       },
       "installs": 92,
-      "installs30": 38
+      "installs30": 36
     },
     {
       "id": "reading-room",
@@ -230,8 +230,8 @@
           "description": "像在读一本排得很好的书：暖色纸上的大号衬线字，棕色墨迹，行距宽、段落舒展，粗体为红、斜体为蓝、链接为金；夜里是灯下的书页。配色参考 Primary，CSS 为我们自己编写。"
         }
       },
-      "installs": 69,
-      "installs30": 30
+      "installs": 71,
+      "installs30": 31
     },
     {
       "id": "misty",
@@ -251,8 +251,8 @@
           "description": "由 Typora 主题 Misty 改造（E-Tiger Studio, 2017-2020, MIT），同时参考 VLOOK：绿蓝渐变的标题、带编号的章节和柔和的提示块，一个文件跟随浅色与深色。"
         }
       },
-      "installs": 158,
-      "installs30": 66
+      "installs": 160,
+      "installs30": 64
     },
     {
       "id": "article",
@@ -275,7 +275,7 @@
         }
       },
       "installs": 96,
-      "installs30": 38
+      "installs30": 35
     },
     {
       "id": "codex-mono",
@@ -297,8 +297,8 @@
           "description": "写作者的终端：全文用等宽字体，标题居中，各级标题统一用石板灰，引用带底色和彩色竖条，高亮用描边。参考 liangjingkanji 的 Drake。"
         }
       },
-      "installs": 81,
-      "installs30": 35
+      "installs": 82,
+      "installs30": 33
     },
     {
       "id": "fjord",
@@ -321,7 +321,7 @@
         }
       },
       "installs": 41,
-      "installs30": 19
+      "installs30": 16
     },
     {
       "id": "inkpaper",
@@ -343,8 +343,8 @@
           "description": "纸上的墨：温暖的纸色页和近黑的夜间页，标题如墨，链接为青色，代码低调。基于 Steph Ango 的 Flexoki，https://stephango.com/flexoki。"
         }
       },
-      "installs": 80,
-      "installs30": 43
+      "installs": 81,
+      "installs30": 40
     },
     {
       "id": "latte-mocha",
@@ -390,7 +390,7 @@
         }
       },
       "installs": 61,
-      "installs30": 30
+      "installs30": 28
     },
     {
       "id": "nosferatu",
@@ -436,7 +436,7 @@
         }
       },
       "installs": 29,
-      "installs30": 11
+      "installs30": 10
     },
     {
       "id": "tidepool",
@@ -459,7 +459,7 @@
         }
       },
       "installs": 66,
-      "installs30": 26
+      "installs30": 25
     },
     {
       "id": "plain",
@@ -481,8 +481,8 @@
           "description": "Textus 默认外观去掉标题标记：字体和颜色相同，三级和四级标题不带标记。"
         }
       },
-      "installs": 68,
-      "installs30": 32
+      "installs": 69,
+      "installs30": 31
     },
     {
       "id": "manuscript",
@@ -504,8 +504,8 @@
           "description": "打字机草稿：米白纸上的打字机字体，页面窄，标题大写并带章节符号，点缀色为色带红。"
         }
       },
-      "installs": 62,
-      "installs30": 27
+      "installs": 63,
+      "installs30": 26
     }
   ]
 }
