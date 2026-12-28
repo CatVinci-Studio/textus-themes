@@ -24,7 +24,7 @@
         }
       },
       "installs": 262,
-      "installs30": 109
+      "installs30": 103
     },
     {
       "id": "one-dark",
@@ -46,8 +46,8 @@
           "description": "写代码的人最爱的写作配色：白天 One Light，夜里 One Dark，蓝色链接，标题依次为紫、蓝、绿、金，代码也用同一套颜色。基于 Atom One 配色。"
         }
       },
-      "installs": 282,
-      "installs30": 99
+      "installs": 283,
+      "installs30": 97
     },
     {
       "id": "rose-pine",
@@ -70,7 +70,7 @@
         }
       },
       "installs": 116,
-      "installs30": 45
+      "installs30": 42
     },
     {
       "id": "solarized",
@@ -93,7 +93,7 @@
         }
       },
       "installs": 88,
-      "installs30": 28
+      "installs30": 25
     },
     {
       "id": "tokyo-night",
@@ -139,7 +139,7 @@
         }
       },
       "installs": 95,
-      "installs30": 35
+      "installs30": 33
     },
     {
       "id": "compact",
@@ -162,7 +162,7 @@
         }
       },
       "installs": 64,
-      "installs30": 24
+      "installs30": 23
     },
     {
       "id": "contrast",
@@ -185,7 +185,7 @@
         }
       },
       "installs": 113,
-      "installs30": 39
+      "installs30": 38
     },
     {
       "id": "outline",
@@ -207,7 +207,7 @@
           "description": "适合计划、待办和大纲：冷白底上的简洁无衬线字体，标题按级别换色，粉色粗体、青绿引用，列表项留白宽松。配色参考 Things，CSS 为我们自己编写。"
         }
       },
-      "installs": 93,
+      "installs": 94,
       "installs30": 30
     },
     {
@@ -231,7 +231,7 @@
         }
       },
       "installs": 71,
-      "installs30": 28
+      "installs30": 27
     },
     {
       "id": "misty",
@@ -252,7 +252,7 @@
         }
       },
       "installs": 163,
-      "installs30": 58
+      "installs30": 57
     },
     {
       "id": "article",
@@ -275,7 +275,7 @@
         }
       },
       "installs": 100,
-      "installs30": 32
+      "installs30": 30
     },
     {
       "id": "codex-mono",
@@ -298,7 +298,7 @@
         }
       },
       "installs": 83,
-      "installs30": 31
+      "installs30": 29
     },
     {
       "id": "fjord",
@@ -344,7 +344,7 @@
         }
       },
       "installs": 82,
-      "installs30": 37
+      "installs30": 35
     },
     {
       "id": "latte-mocha",
@@ -367,7 +367,7 @@
         }
       },
       "installs": 59,
-      "installs30": 18
+      "installs30": 17
     },
     {
       "id": "lazuli",
@@ -390,7 +390,7 @@
         }
       },
       "installs": 65,
-      "installs30": 30
+      "installs30": 29
     },
     {
       "id": "nosferatu",
@@ -459,7 +459,7 @@
         }
       },
       "installs": 67,
-      "installs30": 23
+      "installs30": 22
     },
     {
       "id": "plain",
