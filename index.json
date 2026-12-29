@@ -23,8 +23,8 @@
           "description": "像 GitHub 显示 README 那样排版：系统无衬线字体，白底或 GitHub 的深色页面，一、二级标题带分隔线，灰色引用，隔行底色的表格，代码用 GitHub 自己的配色。参照 github-markdown-css 编写，与 GitHub 官方无关。"
         }
       },
-      "installs": 262,
-      "installs30": 103
+      "installs": 263,
+      "installs30": 102
     },
     {
       "id": "one-dark",
@@ -46,8 +46,8 @@
           "description": "写代码的人最爱的写作配色：白天 One Light，夜里 One Dark，蓝色链接，标题依次为紫、蓝、绿、金，代码也用同一套颜色。基于 Atom One 配色。"
         }
       },
-      "installs": 283,
-      "installs30": 97
+      "installs": 284,
+      "installs30": 93
     },
     {
       "id": "rose-pine",
@@ -70,7 +70,7 @@
         }
       },
       "installs": 116,
-      "installs30": 42
+      "installs30": 41
     },
     {
       "id": "solarized",
@@ -92,8 +92,8 @@
           "description": "低眩光的平静配色，适合长时间阅读：白天是 Solarized 的暖色浅底，夜里是深蓝绿底，蓝色链接、青绿标题、橙色代码。基于 Solarized 配色。"
         }
       },
-      "installs": 88,
-      "installs30": 25
+      "installs": 89,
+      "installs30": 26
     },
     {
       "id": "tokyo-night",
@@ -139,7 +139,7 @@
         }
       },
       "installs": 95,
-      "installs30": 33
+      "installs30": 31
     },
     {
       "id": "compact",
@@ -185,7 +185,7 @@
         }
       },
       "installs": 113,
-      "installs30": 38
+      "installs30": 37
     },
     {
       "id": "outline",
@@ -208,7 +208,7 @@
         }
       },
       "installs": 94,
-      "installs30": 30
+      "installs30": 29
     },
     {
       "id": "reading-room",
@@ -230,8 +230,8 @@
           "description": "像在读一本排得很好的书：暖色纸上的大号衬线字，棕色墨迹，行距宽、段落舒展，粗体为红、斜体为蓝、链接为金；夜里是灯下的书页。配色参考 Primary，CSS 为我们自己编写。"
         }
       },
-      "installs": 71,
-      "installs30": 27
+      "installs": 73,
+      "installs30": 29
     },
     {
       "id": "misty",
@@ -251,8 +251,8 @@
           "description": "由 Typora 主题 Misty 改造（E-Tiger Studio, 2017-2020, MIT），同时参考 VLOOK：绿蓝渐变的标题、带编号的章节和柔和的提示块，一个文件跟随浅色与深色。"
         }
       },
-      "installs": 163,
-      "installs30": 57
+      "installs": 164,
+      "installs30": 58
     },
     {
       "id": "article",
@@ -297,8 +297,8 @@
           "description": "写作者的终端：全文用等宽字体，标题居中，各级标题统一用石板灰，引用带底色和彩色竖条，高亮用描边。参考 liangjingkanji 的 Drake。"
         }
       },
-      "installs": 83,
-      "installs30": 29
+      "installs": 84,
+      "installs30": 30
     },
     {
       "id": "fjord",
@@ -390,7 +390,7 @@
         }
       },
       "installs": 65,
-      "installs30": 29
+      "installs30": 28
     },
     {
       "id": "nosferatu",
